@@ -13,6 +13,8 @@
 html {
     font-size: 62.5%;
     scroll-behavior: smooth;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px; /* Ajuste conforme altura real do header */
 }
 
 body {
@@ -249,6 +251,29 @@ span {
         display: flex;
     }
 }
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+
+    .home-img img {
+        width: 60vw;
+        max-width: 300px;
+    }
+
+    .home-content h1 {
+        font-size: 4rem;
+    }
+
+    .home-content p {
+        font-size: 1.4rem;
+        margin: 0 auto;
+    }
+}
+
 
 #menu-toggle {
     display: none;
